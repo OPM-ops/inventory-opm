@@ -1,5 +1,100 @@
 [
   {
+    "id": "pikachu-toploader-penny-sleeves-combo-pack-mvysoc0u",
+    "name": "Pikachu Toploader & Penny Sleeves Combo Pack",
+    "category": "Accesorios",
+    "categoryId": "accesorios",
+    "price": 40000,
+    "originalPrice": 35000,
+    "description": "¡Protege tus cartas favoritas con el estilo de Pikachu! Este combo oficial de Ultra PRO combina dos elementos esenciales para cualquier coleccionista de Pokémon TCG: fundas protectoras Penny Sleeves y Toploaders rígidos con un elegante diseño de Pikachu en foil dorado.\n\nSu doble sistema de protección ayuda a mantener tus cartas en excelentes condiciones, minimizando los arañazos, el desgaste y los daños ocasionados por la manipulación, el almacenamiento o el transporte.",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": true,
+    "encargo": false,
+    "includes": [
+      "25 Toploaders rígidos con diseño de Pikachu en foil dorado.",
+      "25 Penny Sleeves transparentes para protección interior."
+    ],
+    "images": [
+      "images/products/Pikachu-Toploader.png"
+    ],
+    "stock": 1,
+    "location": "Mi casa"
+  },
+  {
+    "id": "coleccion-premium-morpeko-v-union-crown-zenith-mvyrreza",
+    "name": "Colección Premium Morpeko V-UNION Crown Zenith",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 225000,
+    "originalPrice": 220000,
+    "description": "¡Morpeko y Marnie unen fuerzas en una colección especial de Pokémon TCG! Descubre el poder de Morpeko V-UNION, una impresionante carta formada por cuatro cartas promocionales que, al combinarse, crean una ilustración completa y permiten utilizar sus cuatro poderosos ataques en combate.\n\nEsta colección es ideal tanto para jugadores como para coleccionistas, e incluye accesorios exclusivos y sobres de la expansión Cenit Supremo, una de las colecciones más especiales de la serie Espada y Escudo.",
+    "expansion": "Crown Zenith",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": true,
+    "encargo": false,
+    "includes": [
+      "4 cartas promocionales holográficas de Morpeko V-UNION.",
+      "1 carta promocional de Profesor Burnet.",
+      "1 carta jumbo de Morpeko V-UNION.",
+      "1 tapete de juego con ilustraciones de Marnie y Morpeko.",
+      "1 pin coleccionable de Morpeko.",
+      "5 sobres de refuerzo de Pokémon TCG: Cenit Supremo."
+    ],
+    "images": [
+      "images/products/12_63155706-fb9c-4cf4-b56c-7fb6294b6997.webp",
+      "images/products/morpeko-cenit-supremo-2.png"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Español"
+          }
+        ]
+      }
+    ],
+    "stock": 4
+  },
+  {
+    "id": "mini-tin-vibrant-paldea-mvyra945",
+    "name": "Mini Tin Vibrant Paldea",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 50000,
+    "originalPrice": 55000,
+    "description": "¡Lleva tus Pokémon favoritos de Paldea a todas partes! Las Mini Latas de Vibrant Paldea llegan con cinco diseños coleccionables diferentes, protagonizados por Pokémon como Dachsbun, Arboliva, Palafin, Espathra y Ceruledge.\n\nCada lata incluye sobres de refuerzo para descubrir nuevas cartas, una hoja de stickers y una tarjeta ilustrada exclusiva que presenta el diseño de la mini lata. Además, las ilustraciones de los cinco modelos se complementan para formar una imagen panorámica al reunir toda la colección.",
+    "expansion": "Otros",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": true,
+    "encargo": false,
+    "includes": [
+      "1 sobre de Llamas Obsidianas.",
+      "1 sobre de Brecha Paradójica.",
+      "1 hoja de stickers coleccionables.",
+      "1 tarjeta ilustrada con el diseño de la mini lata"
+    ],
+    "images": [
+      "images/products/siguemeeninstagram_1920x1920px_-2024-08-11T173106.771.webp",
+      "images/products/image_3840.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Español"
+          }
+        ]
+      }
+    ],
+    "stock": 2,
+    "location": "Mi casa"
+  },
+  {
     "id": "binder-mega-charizard-x-y-mvbfwwes",
     "name": "Binder Mega Charizard X & Y",
     "category": "Accesorios",

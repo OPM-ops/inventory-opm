@@ -5785,21 +5785,21 @@
   },
   {
     "id": "Pokeball-Tin-2025",
-    "name": "Pokeball Tin Q4 2025",
+    "name": "Pokeball Tin 2021",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 73000,
+    "price": 50000,
+    "originalPrice": 70000,
     "description": "¿Qué hay dentro de una Poké Ball? ¡La respuesta son las cartas TCG de Pokémon, por supuesto!",
     "expansion": "Otros",
     "status": "agotado",
-    "new": false,
-    "bestSeller": false,
+    "new": true,
+    "bestSeller": true,
     "encargo": false,
     "includes": [
-      "2 hojas de pagatinas",
-      "1 sobre de Surging Sparks",
-      "1 sobre de Journey Together",
-      "1 sobre de Destined Rivals"
+      "1 Moneda de Quaxly",
+      "2 Sobres de Resplandor Astral",
+      "1 Sobre de Astros Brillantes)"
     ],
     "images": [
       "images/products/Pokeball Tin.jpg",

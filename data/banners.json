@@ -1,5 +1,23 @@
 [
   {
+    "image": "images/banners/Navidad.png",
+    "title": "Christmas Shiny",
+    "subtitle": "Queremos celebrar estas fechas con nuestra comunidad y qué mejor manera de hacerlo que con una tanda especial de descuentos en productos Pokémon TCG y mucho más. ⚡  🎄 Ofertas especiales por tiempo limitado.",
+    "buttonText": "Ver ofertas",
+    "link": "",
+    "mediaType": "image",
+    "scope": "global",
+    "filterType": "bestSeller",
+    "filterValue": "true"
+  },
+  {
+    "image": "images/banners/sss.png",
+    "title": "¡Síguenos en Instagram!",
+    "subtitle": "@one_play_more",
+    "buttonText": "Ir a Instagram",
+    "link": "https://www.instagram.com/one_play_more/"
+  },
+  {
     "image": "images/banners/30th aniversario.jpg",
     "title": "Pokémon 30 Aniversario",
     "subtitle": "Celebra tres décadas de aventura con las ediciones especiales del 30 Aniversario de Pokémon. Unidades altamente limitadas. ¡Asegura tu parte de la leyenda!",
@@ -9,13 +27,6 @@
     "scope": "global",
     "filterType": "expansion",
     "filterValue": "30th aniversario"
-  },
-  {
-    "image": "images/banners/sss.png",
-    "title": "¡Síguenos en Instagram!",
-    "subtitle": "@one_play_more",
-    "buttonText": "Ir a Instagram",
-    "link": "https://www.instagram.com/one_play_more/"
   },
   {
     "image": "images/banners/deltareign.jpg",
@@ -38,17 +49,6 @@
     "scope": "global",
     "filterType": "expansion",
     "filterValue": "Pitch Black"
-  },
-  {
-    "image": "images/banners/chaosrising.png",
-    "title": "CHAOS RISING",
-    "subtitle": "El poder emerge. El caos comienza.",
-    "buttonText": "EXPLORAR EXPANSIÓN",
-    "link": "#productos",
-    "mediaType": "image",
-    "scope": "global",
-    "filterType": "expansion",
-    "filterValue": "Chaos Rising"
   },
   {
     "image": "",

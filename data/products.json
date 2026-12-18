@@ -4603,11 +4603,11 @@
   },
   {
     "id": "booster-box-mega-symphonia-msw97ouw",
-    "name": "Booster Box Mega Symphonia",
+    "name": "Booster Mega Symphonia",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 500000,
-    "originalPrice": 510000,
+    "price": 16000,
+    "originalPrice": 20000,
     "description": "¡El poder de Mega Gardevoir ex llega con Mega Symphonia!\n\nDescubre Mega Symphonia (M1S), una de las primeras expansiones de la nueva era Mega Evolution, directamente desde Japón.",
     "expansion": "Japonés",
     "status": "disponible",
@@ -4615,11 +4615,10 @@
     "bestSeller": true,
     "encargo": false,
     "includes": [
-      "30 sobres de Mega Symphonia (M1S)",
       "5 cartas aleatorias por sobre"
     ],
     "images": [
-      "images/products/5_663892d2-8cec-4b6d-85bd-e54e12e2b48e.webp"
+      "images/products/3d8bcf79b44ab96a0ac5184c37bf13135dc691875e53b173df4c882d971dcca8.webp"
     ],
     "attributes": [
       {

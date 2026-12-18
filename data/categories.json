@@ -729,8 +729,8 @@
         "name": "Sword & Shield",
         "filterType": "expansion",
         "filterValue": "Sword & Shield",
-        "era": "Sword & Shield",
-        "image": "images/expansiones/era-logos/sword-shield.svg"
+        "image": "images/expansiones/swsh125_logo_169_en.png",
+        "era": "Sword & Shield"
       },
       {
         "id": "rebel-clash",
@@ -1895,8 +1895,8 @@
         "name": "Sword & Shield",
         "filterType": "expansion",
         "filterValue": "Sword & Shield",
-        "era": "Sword & Shield",
-        "image": "images/expansiones/era-logos/sword-shield.svg"
+        "image": "images/expansiones/swsh125_logo_169_en.png",
+        "era": "Sword & Shield"
       },
       {
         "id": "rebel-clash",

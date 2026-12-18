@@ -1,5 +1,113 @@
 [
   {
+    "id": "hisuian-electrode-v-box-mxta1ti7",
+    "name": "Hisuian Electrode V Box",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 70000,
+    "originalPrice": 120000,
+    "description": "Esta colección presenta al explosivo Pokémon de la región de Hisui en una caja especial que reúne cartas promocionales holográficas, sobres de expansión y una versión de gran tamaño para los coleccionistas.\n\nUna excelente oportunidad para disfrutar de la era Espada y Escudo y añadir nuevas piezas a tu colección Pokémon TCG.",
+    "expansion": "Otros",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": true,
+    "encargo": false,
+    "includes": [
+      "1 carta promocional foil de Electrode de Hisui V.",
+      "1 carta foil de Electrode de Kanto.",
+      "1 carta Jumbo foil de Electrode de Hisui V.",
+      "4 sobres de refuerzo de Pokémon TCG."
+    ],
+    "images": [
+      "images\\products/electrode-v.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Español",
+            "price": 70000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zoroark-de-hisui-vastro-premium-collection-mxt9wr1r",
+    "name": "Zoroark de Hisui V‑ASTRO Premium Collection",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 120000,
+    "originalPrice": 200000,
+    "description": "¡Desata el poder de las ilusiones con Zoroark de Hisui V-ASTRO!\n\nEsta colección Premium de Pokémon TCG presenta al misterioso Zoroark de Hisui en una espectacular selección de cartas promocionales foil, acompañadas de sobres de expansión y accesorios exclusivos para jugadores y coleccionistas.",
+    "expansion": "Otros",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": true,
+    "encargo": false,
+    "includes": [
+      "1 carta promocional foil de Zoroark de Hisui V-ASTRO.",
+      "1 carta promocional Full Art foil de Zoroark de Hisui V.",
+      "1 carta Jumbo foil de Zoroark de Hisui V-ASTRO.",
+      "6 sobres de refuerzo de Pokémon TCG.",
+      "1 pin coleccionable de Zoroark de Hisui.",
+      "1 marcador acrílico V-ASTRO.",
+      "1 moneda metálica de Zoroark de Hisui."
+    ],
+    "images": [
+      "images\\products/111.avif"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Español"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deck-crafters-collection-2026-mxt5lulk",
+    "name": "Deck Crafter's Collection (2026)",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 30000,
+    "originalPrice": 60000,
+    "description": "Lleva tu estrategia al siguiente nivel con una colección diseñada para los jugadores de Pokémon TCG. Esta edición reúne 40 cartas esenciales para la construcción de mazos, incluyendo una carta foil de Meowth ex y una selección de cartas de Entrenador utilizadas en estrategias competitivas.",
+    "expansion": "Decks",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": true,
+    "encargo": false,
+    "includes": [
+      "1 carta foil de Meowth ex.",
+      "39 cartas de Entrenador listas para jugar.",
+      "1 guía para la construcción de mazos (Deck Crafter's Guide).",
+      "9 separadores etiquetados para organizar tu colección.",
+      "1 sobre de refuerzo de Pokémon TCG."
+    ],
+    "images": [
+      "images/products/deck-crafter.png"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Español"
+          },
+          {
+            "value": "Inglés"
+          }
+        ]
+      }
+    ],
+    "stock": 4
+  },
+  {
     "id": "pikachu-toploader-penny-sleeves-combo-pack-mvysoc0u",
     "name": "Pikachu Toploader & Penny Sleeves Combo Pack",
     "category": "Accesorios",
@@ -30,7 +138,7 @@
     "originalPrice": 220000,
     "description": "¡Morpeko y Marnie unen fuerzas en una colección especial de Pokémon TCG! Descubre el poder de Morpeko V-UNION, una impresionante carta formada por cuatro cartas promocionales que, al combinarse, crean una ilustración completa y permiten utilizar sus cuatro poderosos ataques en combate.\n\nEsta colección es ideal tanto para jugadores como para coleccionistas, e incluye accesorios exclusivos y sobres de la expansión Cenit Supremo, una de las colecciones más especiales de la serie Espada y Escudo.",
     "expansion": "Crown Zenith",
-    "status": "disponible",
+    "status": "agotado",
     "new": true,
     "bestSeller": true,
     "encargo": false,
@@ -146,7 +254,7 @@
     "price": 10000,
     "originalPrice": 12000,
     "description": "La primera línea de defensa para tus cartas más valiosas. Las Penny Sleeves (fundas suaves) son indispensables para cualquier coleccionista de Pokémon TCG, Magic: The Gathering o cartas deportivas. Diseñadas para combinarse perfectamente con Toploaders (micas rígidas), evitan rayones por fricción y protegen la superficie contra polvo y suciedad.",
-    "status": "disponible",
+    "status": "agotado",
     "new": false,
     "bestSeller": true,
     "encargo": true,
@@ -166,7 +274,7 @@
     "name": "Binder 30th Celebrations",
     "category": "Accesorios",
     "categoryId": "accesorios",
-    "price": 70000,
+    "price": 50000,
     "originalPrice": 80000,
     "description": "¡La carpeta definitiva para celebrar los 30 años de Pokémon TCG!   Guarda y presume tus mejores cartas con el álbum conmemorativo de la edición 30th Celebration. Un accesorio imprescindible para cualquier coleccionista que busca proteger sus cartas con el mejor estilo.",
     "expansion": "30th aniversario",
@@ -189,7 +297,7 @@
     "name": "Booster 30th aniversario",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 35000,
+    "price": 30000,
     "originalPrice": 40000,
     "description": "Este sobre conmemorativo de 30 aniversario está diseñado exclusivamente para verdaderos coleccionistas y entrenadores. Cada paquete incluye una selección única de cartas donde cada una de ellas es foil (holográfica), garantizando brillo y nostalgia en cada apertura.",
     "expansion": "30th aniversario",
@@ -211,7 +319,7 @@
         "options": [
           {
             "value": "Inglés",
-            "price": 35000
+            "price": 30000
           }
         ]
       }
@@ -2148,9 +2256,10 @@
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
     "price": 500000,
+    "originalPrice": 520000,
     "description": "Prepárate para adentrarte en las llamas de Phantasmal Flames con esta Elite Trainer Box, una excelente opción para coleccionistas y jugadores que buscan disfrutar de la expansión con una combinación de sobres, accesorios exclusivos y una carta promocional especial de Charcadet.",
     "expansion": "Phantasmal Flames",
-    "status": "disponible",
+    "status": "agotado",
     "new": false,
     "bestSeller": true,
     "encargo": false,
@@ -2180,8 +2289,7 @@
       }
     ],
     "stock": 1,
-    "location": "Mi casa",
-    "originalPrice": 520000
+    "location": "Mi casa"
   },
   {
     "id": "salamence-ex-journey-together-stamped---jtg-114159-mtvzuxe1",
@@ -2964,7 +3072,8 @@
     "name": "Poster Colletion 30th Celebration",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 120000,
+    "price": 80000,
+    "originalPrice": 120000,
     "description": "Celebra los 30 años de Pokémon TCG con la 30th Celebration Poster Collection, una colección especial que reúne a tres de los Pokémon legendarios más icónicos de Kanto: Articuno, Zapdos y Moltres.\n\nAdemás de sus tres cartas promocionales holográficas, incluye sobres de la expansión 30th Celebration y un póster de doble cara con ilustraciones de más de 160 cartas del set, ideal para exhibir y disfrutar de esta celebración.",
     "expansion": "30th aniversario",
     "status": "disponible",
@@ -2985,7 +3094,7 @@
         "options": [
           {
             "value": "Inglés",
-            "price": 120000
+            "price": 80000
           }
         ]
       }
@@ -2996,7 +3105,8 @@
     "name": "Tech Sticker Colletion 30th Celebration",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 115000,
+    "price": 105000,
+    "originalPrice": 115000,
     "description": "Celebra los 30 años de Pokémon con la 30th Celebration Tech Sticker Collection, una colección que combina cartas y stickers en una presentación especial. Disponible con Alolan Exeggutor o Lucario, cada versión incluye una carta promocional foil y una hoja de stickers inspirada en el Pokémon protagonista, acompañadas por tres sobres de la expansión 30th Celebration.\n\nUna opción ideal para quienes quieren disfrutar de la celebración, abrir algunos sobres y sumar una pieza diferente a su colección.",
     "expansion": "30th aniversario",
     "status": "agotado",
@@ -3017,11 +3127,12 @@
         "options": [
           {
             "value": "Exeggutor Inglés",
-            "price": 115001
+            "price": 105000
           },
           {
             "value": "Lucario Inglés",
-            "price": 115000
+            "price": 115000,
+            "available": false
           }
         ]
       }
@@ -3111,11 +3222,10 @@
     "name": "Booster Bundle Delta Reign",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "delta-reign",
     "price": 135000,
     "description": "Una tormenta legendaria se acerca con Delta Reign. El Booster Bundle reúne varios sobres de la expansión en una sola presentación, ideal para quienes buscan ampliar su colección, descubrir nuevas cartas y disfrutar de varias aperturas de Delta Reign.",
     "expansion": "Delta Reign",
-    "status": "preventa",
+    "status": "disponible",
     "new": false,
     "bestSeller": false,
     "encargo": false,
@@ -3147,11 +3257,10 @@
     "name": "Elite Trainer Box Delta Reign",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "delta-reign",
     "price": 235000,
     "description": "Prepárate para una nueva tormenta con la Elite Trainer Box de Delta Reign. Con Mega Rayquaza ex como protagonista, esta ETB reúne sobres de la expansión, una carta promocional exclusiva de Kyogre y diferentes accesorios para jugadores y coleccionistas. Una presentación completa para disfrutar y explorar todo lo que trae Delta Reign.",
     "expansion": "Delta Reign",
-    "status": "preventa",
+    "status": "disponible",
     "new": false,
     "bestSeller": false,
     "encargo": false,
@@ -3179,8 +3288,7 @@
           },
           {
             "value": "Inglés",
-            "price": 235000,
-            "available": false
+            "price": 235000
           }
         ]
       }
@@ -3191,11 +3299,10 @@
     "name": "Booster Delta Reign",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "delta-reign",
     "price": 20000,
     "description": "Desata una nueva tormenta con Delta Reign. Cada sobre te da la oportunidad de descubrir nuevas cartas de la expansión, con Pokémon como Mega Rayquaza ex, Mega Golurk ex, Mega Malamar ex y Mega Golisopod ex entre sus protagonistas. Una opción ideal para coleccionar, completar el set o simplemente disfrutar de una buena apertura.",
     "expansion": "Delta Reign",
-    "status": "preventa",
+    "status": "disponible",
     "new": false,
     "bestSeller": false,
     "encargo": false,
@@ -3211,7 +3318,7 @@
         "options": [
           {
             "value": "Inglés",
-            "price": 21000
+            "price": 20000
           },
           {
             "value": "Español",
@@ -3226,11 +3333,10 @@
     "name": "Build & Battle Delta Reign",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "delta-reign",
     "price": 100000,
     "description": "Prepárate para construir tu mazo y entrar en batalla con Pokémon Delta Reign. Esta Build & Battle Box combina sobres de la nueva expansión con un mazo de 40 cartas listo para jugar, ideal para comenzar a explorar las nuevas estrategias de Delta Reign y enfrentarte a otros jugadores.",
     "expansion": "Delta Reign",
-    "status": "preventa",
+    "status": "disponible",
     "new": false,
     "bestSeller": false,
     "encargo": false,
@@ -3263,11 +3369,10 @@
     "name": "3 Blíster Delta Reign",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "delta-reign",
     "price": 65000,
     "description": "El blíster de 3 sobres es una excelente opción para coleccionistas y jugadores que quieren abrir algunos sobres de la expansión y llevarse además una carta promocional exclusiva. Una presentación compacta, ideal tanto para abrir como para conservar sellada.",
     "expansion": "Delta Reign",
-    "status": "preventa",
+    "status": "disponible",
     "new": true,
     "bestSeller": false,
     "encargo": false,
@@ -3299,11 +3404,10 @@
     "name": "Booster Box Delta Reign",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "delta-reign",
     "price": 685000,
     "description": "Asegura la máxima experiencia de apertura. Esta caja sellada es perfecta para completar tu set mucho más rápido, organizar drafts con amigos o ir directo por las cartas más valiosas de la expansión. ¡Lleva tu mazo al siguiente nivel asegurando el mejor valor posible por cada sobre!",
     "expansion": "Delta Reign",
-    "status": "preventa",
+    "status": "disponible",
     "new": false,
     "bestSeller": false,
     "encargo": false,
@@ -3320,7 +3424,7 @@
         "options": [
           {
             "value": "Inglés",
-            "price": 700000
+            "price": 685000
           },
           {
             "value": "Español",
@@ -4245,7 +4349,7 @@
     "price": 35000,
     "description": "Adéntrate en la Lost Zone con un sobre de Pokémon TCG: Sword & Shield Lost Origin, una expansión donde las dimensiones comienzan a distorsionarse y Pokémon poderosos aprovechan el misterioso poder de la Lost Zone.\n\nCada sobre es una nueva oportunidad para descubrir cartas de gran rareza, Pokémon V y VSTAR, cartas Radiant y espectaculares cartas de la Trainer Gallery.",
     "expansion": "Lost Origin",
-    "status": "proximamente",
+    "status": "disponible",
     "new": true,
     "bestSeller": false,
     "encargo": false,
@@ -4664,12 +4768,11 @@
     "name": "Booster Bundle Perfect Order",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "perfect-order",
     "price": 140000,
     "originalPrice": 150000,
     "description": "Descubre la expansión Mega Evolution Perfect Order con este Booster Bundle, una excelente opción para coleccionistas y jugadores que quieren disfrutar de varias aperturas en un formato práctico.",
     "expansion": "Perfect Order",
-    "status": "disponible",
+    "status": "agotado",
     "new": false,
     "bestSeller": true,
     "encargo": false,
@@ -5039,7 +5142,7 @@
     "name": "Booster Box Pitch Black",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 730000,
+    "price": 550000,
     "originalPrice": 750000,
     "description": "Sumérgete en la oscuridad con la Booster Box de Pitch Black, una excelente opción para coleccionistas y jugadores que buscan abrir una gran cantidad de sobres de esta esperada expansión.\n🌑 Una caja. Múltiples oportunidades. La oscuridad guarda grandes sorpresas.",
     "expansion": "Pitch Black",
@@ -5060,7 +5163,7 @@
         "options": [
           {
             "value": "Inglés",
-            "price": 730000
+            "price": 550000
           }
         ]
       }
@@ -5102,8 +5205,7 @@
     "name": "Booster Box Chaos Rising (36 sobres)",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "chaos-rising",
-    "price": 730000,
+    "price": 700000,
     "originalPrice": 750000,
     "description": "Adéntrate en Mega Evolution Chaos Rising, una expansión llena de poderosas Mega Evoluciones, nuevas estrategias y espectaculares cartas de colección.\n\nEsta Booster Box contiene 36 sobres de refuerzo, ofreciéndote una gran cantidad de oportunidades para descubrir Pokémon ex, cartas de Entrenador y algunas de las increíbles ilustraciones especiales de la expansión.",
     "expansion": "Chaos Rising",
@@ -5124,7 +5226,7 @@
         "options": [
           {
             "value": "Inglés",
-            "price": 730000
+            "price": 700000
           }
         ]
       }
@@ -5175,7 +5277,8 @@
     "name": "Checklane Blíster Chaos Rising",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 30000,
+    "price": 25000,
+    "originalPrice": 30000,
     "description": "Este práctico Checklane Blister, es perfecto para coleccionistas y jugadores que quieran abrir un sobre de la nueva expansión y conseguir una carta promocional exclusiva del producto.",
     "expansion": "Chaos Rising",
     "status": "disponible",
@@ -5197,7 +5300,7 @@
         "options": [
           {
             "value": "Inglés",
-            "price": 30000
+            "price": 25000
           }
         ]
       }
@@ -5497,7 +5600,7 @@
     "price": 45000,
     "originalPrice": 50000,
     "description": "Lleva a tu colección a la brillante arqueóloga de los Sombrero de Paja con este Funko Pop! de Nico Robin, inspirado en su aparición durante el Arco de Egghead (Egghead Island) de One Piece.",
-    "status": "disponible",
+    "status": "agotado",
     "new": true,
     "bestSeller": true,
     "encargo": false,
@@ -5552,7 +5655,7 @@
     "categoryId": "funko",
     "price": 55000,
     "description": "Lleva el poder de los Saiyajin a tu colección con este increíble Funko Pop! de Goku Super Saiyan, inspirado en Dragon Ball Z. Esta figura muestra a Goku en plena preparación de su icónico Kamehameha",
-    "status": "disponible",
+    "status": "agotado",
     "new": false,
     "bestSeller": false,
     "encargo": false,
@@ -5632,19 +5735,21 @@
   {
     "id": "Sleeves-Pikachu",
     "name": "Sleeves Pikachu - 65 unidades",
-    "category": "Pokémon TCG",
+    "category": "Accesorios",
     "categoryId": "accesorios",
-    "expansion": "otros",
     "price": 45000,
-    "images": [
-      "images/products/Sleeves_Pikachu.png"
-    ],
     "description": "Protege tu mazo con la calidad estándar de la industria. Estos sleeves oficiales de Ultra Pro presentan un diseño vibrante de Pikachu, ofreciendo una alta durabilidad, protección contra el desgaste y un barajado suave.",
+    "expansion": "otros",
+    "status": "agotado",
+    "new": true,
+    "bestSeller": false,
+    "encargo": false,
     "includes": [
       "65 Sleeves rigidos Ultra Pro"
     ],
-    "bestSeller": false,
-    "new": true
+    "images": [
+      "images/products/Sleeves_Pikachu.png"
+    ]
   },
   {
     "id": "Booster-Tempestad",
@@ -5950,12 +6055,11 @@
     "name": "Tech Sticker Collection Ascended Heroes",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "ascended-heroes",
     "price": 70000,
     "originalPrice": 80000,
     "description": "Mega evoluciona tu juego de pegatinas! Pokémon de la región de Kanto están ascendiendo a la grandeza, tanto como tarjetas promocionales como stickers.",
     "expansion": "Ascended Heroes",
-    "status": "disponible",
+    "status": "agotado",
     "new": true,
     "bestSeller": true,
     "encargo": false,

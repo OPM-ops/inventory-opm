@@ -1,5 +1,71 @@
 [
   {
+    "id": "first-partner-illustration-collection-series-2-mxtkb5r7",
+    "name": "First Partner Illustration Collection Series 2",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 60000,
+    "originalPrice": 110000,
+    "description": "La segunda serie de First Partner Illustration Collection reúne a los Pokémon iniciales de tres generaciones muy queridas: Johto, Unova y Galar. Una colección especial que destaca por sus increíbles ilustraciones promocionales, perfectas para los amantes de Pokémon y los coleccionistas.",
+    "expansion": "Otros",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": true,
+    "encargo": false,
+    "includes": [
+      "1 sobre especial con 3 cartas promocionales entre 9 diseños posibles.",
+      "2 sobres de refuerzo de Pokémon TCG.",
+      "1 hoja de stickers con los Pokémon iniciales de Johto, Unova y Galar."
+    ],
+    "images": [
+      "images/products/First-Partner-Illustration-Collection-Series-2.png.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Español",
+            "price": 60000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "booster-box-obsian-flames-mxtk29le",
+    "name": "Booster Box Obsian Flames",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 450000,
+    "originalPrice": 650000,
+    "description": "Llamas Obsidianas trae consigo una emocionante selección de Pokémon, cartas de Entrenador y espectaculares ilustraciones especiales. Su gran protagonista es Charizard ex, que debuta con su impresionante transformación de tipo Tera Oscuro, convirtiéndose en una de las cartas más buscadas de esta expansión.",
+    "expansion": "Obsidian Flames",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": true,
+    "encargo": false,
+    "includes": [
+      "36 sobres de refuerzo de Pokémon TCG.",
+      "10 cartas y 1 Energía Básica por sobre.",
+      "Oportunidad de conseguir cartas Pokémon ex, ilustraciones especiales, cartas raras y mucho más."
+    ],
+    "images": [
+      "images/products/b0ccdf0156d964b51e136d9a2287d8735f7f2a045dcaa3f06c1ab01d12003d8d391676.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Español",
+            "price": 450000
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "hisuian-electrode-v-box-mxta1ti7",
     "name": "Hisuian Electrode V Box",
     "category": "Pokémon TCG",
@@ -2897,13 +2963,13 @@
     "name": "Battle Deck Espeon/Umbreon 30th Celebration",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "30th-celebration",
-    "price": 100000,
+    "price": 95000,
+    "originalPrice": 120000,
     "description": "Lleva tus partidas a otro nivel con los 30th Celebration Battle Decks, una edición especial que celebra los 30 años de Pokémon TCG. Elige entre la versión de Espeon ex, inspirada en el día, o Umbreon ex, inspirada en la noche, y disfruta de un mazo completamente holográfico listo para jugar.\n\nCada versión incluye cartas exclusivas con estilo Rara Ilustración, convirtiendo estos mazos en una opción ideal tanto para comenzar a jugar como para sumar una pieza especial a tu colección.",
     "expansion": "30th aniversario",
     "status": "agotado",
-    "new": false,
-    "bestSeller": false,
+    "new": true,
+    "bestSeller": true,
     "encargo": false,
     "includes": [
       "1 mazo de 60 cartas holográficas",
@@ -2920,12 +2986,16 @@
         "name": "Aleatorio - Idioma",
         "options": [
           {
-            "value": "Inglés",
-            "price": 120000
+            "value": "Inglés (Día)",
+            "price": 95000
           },
           {
-            "value": "Aleatorio - Español",
-            "price": 100000
+            "value": "Español (Día)",
+            "price": 95000
+          },
+          {
+            "value": "Español (Noche)",
+            "price": 95000
           }
         ]
       }
@@ -5463,12 +5533,12 @@
     "name": "Booster Obsidian Flames",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 23000,
+    "price": 18000,
     "description": "Esta colección está protagonizada por el imponente Charizard ex Teracristal de tipo Oscuro, una de las cartas más buscadas de la era Scarlet & Violet, acompañado por nuevos Pokémon ex y cartas con ilustraciones especiales.",
     "expansion": "Obsidian Flames",
     "status": "agotado",
-    "new": false,
-    "bestSeller": false,
+    "new": true,
+    "bestSeller": true,
     "encargo": false,
     "includes": [
       "1 sobre Obsidian Flames",
@@ -5483,8 +5553,8 @@
         "name": "Idioma",
         "options": [
           {
-            "value": "Inglés",
-            "price": 23000
+            "value": "Español",
+            "price": 18000
           }
         ]
       }

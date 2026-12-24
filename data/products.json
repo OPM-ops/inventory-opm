@@ -3239,7 +3239,7 @@
     "name": "Booster Evolving Skies",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 35000,
+    "price": 40000,
     "description": "Prepárate para una de las expansiones más queridas de Pokémon Cielos Evolutivos. Con Rayquaza VMAX como protagonista y las distintas Evoluciones de Eevee entre sus cartas más destacadas, cada sobre ofrece la oportunidad de descubrir nuevas cartas para tu colección.\n\nUna expansión que combina poderosos Pokémon de tipo Dragón, Pokémon V y VMAX y algunas de las evoluciones de Eevee más buscadas.",
     "expansion": "Evolving Skies",
     "status": "disponible",
@@ -3258,7 +3258,7 @@
         "options": [
           {
             "value": "Español",
-            "price": 30000
+            "price": 40000
           }
         ]
       }

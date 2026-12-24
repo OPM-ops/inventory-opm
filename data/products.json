@@ -1,5 +1,35 @@
 [
   {
+    "id": "booster-brilliant-stars-my0wkxnh",
+    "name": "Booster Brilliant Stars",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 25000,
+    "description": "¡El brillo de las estrellas llega al mundo Pokémon! ✨ Descubre la expansión Astros Brillantes, una colección que destaca por sus increíbles Pokémon, cartas especiales y espectaculares ilustraciones.",
+    "expansion": "Brilliant Stars",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": false,
+    "encargo": false,
+    "includes": [
+      "1 sobre de expansión Astros Brillantes.",
+      "10 cartas aleatorias."
+    ],
+    "images": [
+      "images/products/pokemon-tcg-sword-shield-brilliant-stars-booster-pack-arts.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Español"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "mega-moonlit-tin-my0w7s9b",
     "name": "Mega Moonlit Tin",
     "category": "Pokémon TCG",

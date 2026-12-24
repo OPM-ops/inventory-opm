@@ -3127,7 +3127,7 @@
     "originalPrice": 120000,
     "description": "Lleva tus partidas a otro nivel con los 30th Celebration Battle Decks, una edición especial que celebra los 30 años de Pokémon TCG. Elige entre la versión de Espeon ex, inspirada en el día, o Umbreon ex, inspirada en la noche, y disfruta de un mazo completamente holográfico listo para jugar.\n\nCada versión incluye cartas exclusivas con estilo Rara Ilustración, convirtiendo estos mazos en una opción ideal tanto para comenzar a jugar como para sumar una pieza especial a tu colección.",
     "expansion": "30th aniversario",
-    "status": "agotado",
+    "status": "disponible",
     "new": true,
     "bestSeller": true,
     "encargo": false,
@@ -3239,8 +3239,7 @@
     "name": "Booster Evolving Skies",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 30000,
-    "originalPrice": 35000,
+    "price": 35000,
     "description": "Prepárate para una de las expansiones más queridas de Pokémon Cielos Evolutivos. Con Rayquaza VMAX como protagonista y las distintas Evoluciones de Eevee entre sus cartas más destacadas, cada sobre ofrece la oportunidad de descubrir nuevas cartas para tu colección.\n\nUna expansión que combina poderosos Pokémon de tipo Dragón, Pokémon V y VMAX y algunas de las evoluciones de Eevee más buscadas.",
     "expansion": "Evolving Skies",
     "status": "disponible",
@@ -6037,8 +6036,8 @@
         "name": "Idioma",
         "options": [
           {
-            "value": "Inglés",
-            "price": 73000
+            "value": "Español",
+            "price": 50000
           }
         ]
       }

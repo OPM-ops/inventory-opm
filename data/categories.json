@@ -729,7 +729,7 @@
         "name": "Sword & Shield",
         "filterType": "expansion",
         "filterValue": "Sword & Shield",
-        "image": "images/expansiones/swsh125_logo_169_en.png",
+        "image": "images/expansiones/era-logos/sword-shield.svg",
         "era": "Sword & Shield"
       },
       {
@@ -858,7 +858,7 @@
         "filterType": "expansion",
         "filterValue": "Crown Zenith",
         "era": "Sword & Shield",
-        "image": "images/expansiones/era-logos/sword-shield.svg"
+        "image": "images/expansiones/swsh125_logo_169_en.png"
       },
       {
         "id": "expansion_sv",
@@ -1895,7 +1895,7 @@
         "name": "Sword & Shield",
         "filterType": "expansion",
         "filterValue": "Sword & Shield",
-        "image": "images/expansiones/swsh125_logo_169_en.png",
+        "image": "images/expansiones/era-logos/sword-shield.svg",
         "era": "Sword & Shield"
       },
       {
@@ -2024,7 +2024,7 @@
         "filterType": "expansion",
         "filterValue": "Crown Zenith",
         "era": "Sword & Shield",
-        "image": "images/expansiones/era-logos/sword-shield.svg"
+        "image": "images/expansiones/swsh125_logo_169_en.png"
       },
       {
         "id": "expansion_sv",

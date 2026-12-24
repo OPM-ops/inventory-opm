@@ -1,5 +1,136 @@
 [
   {
+    "id": "mega-moonlit-tin-my0w7s9b",
+    "name": "Mega Moonlit Tin",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 120000,
+    "description": "¡La noche se llena de magia con las nuevas Megaevoluciones! 🌙✨ Esta increíble lata presenta a dos protagonistas: Mega Gengar ex y Mega Clefable ex, con diseños especiales que harán destacar cualquier colección.",
+    "expansion": "Otros",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": false,
+    "encargo": false,
+    "includes": [
+      "1 carta promocional holográfica de Mega Gengar ex o Mega Clefable ex (según la versión).",
+      "2 sobres de Chaos Rising",
+      "2 Sobres de Perfect Order",
+      "1 lata coleccionable."
+    ],
+    "images": [
+      "images/products/lata-megaluz-lunar-mega-moonlight-tin-gengar-clefable-ex-summer-tins-cartas-pokemon (1).avif"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma / Versión",
+        "options": [
+          {
+            "value": "Inglés - Mega Gengar",
+            "price": 120000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sleeved-booster-temporal-forces-my0vy6cc",
+    "name": "Sleeved Booster Temporal Forces",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 18000,
+    "originalPrice": 23000,
+    "description": "¡El pasado y el futuro se enfrentan en una expansión llena de sorpresas! ⏳ Explora Temporal Forces y descubre poderosos Pokémon Paradoja como Walking Wake ex, Raging Bolt ex, Iron Leaves ex e Iron Crown ex.",
+    "expansion": "Otros",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": true,
+    "encargo": false,
+    "includes": [
+      "- 1 sobre de expansión Temporal Forces.",
+      "- 10 cartas aleatorias.",
+      "- 1 carta de Energía básica.",
+      "- 1 código para Pokémon TCG Live.",
+      "- Presentación protectora Sleeved Booster."
+    ],
+    "images": [
+      "images/products/540.webp"
+    ],
+    "attributes": [
+      {
+        "name": "Idiomas",
+        "options": [
+          {
+            "value": "Español",
+            "price": 18000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sleveed-chaos-rising-my0vj928",
+    "name": "Sleveed Booster Chaos Rising",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 23000,
+    "description": "¡La emoción de la batalla está por comenzar! ⚡ Descubre todo lo que trae Pokémon TCG: Chaos Rising, una expansión llena de nuevos Pokémon, cartas sorprendentes e increíbles ilustraciones para llevar tu colección al siguiente nivel.",
+    "expansion": "Otros",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": false,
+    "encargo": false,
+    "includes": [
+      "- 1 sobre de expansión Chaos Rising.",
+      "- 10 cartas aleatorias de la colección.",
+      "- 1 carta de Energía básica.",
+      "- 1 código para Pokémon TCG Live.",
+      "- Empaque protector de cartón (Sleeved Booster)."
+    ],
+    "images": [
+      "images/products/P11219-ME04_3D_PIGS_Sleeved_Boosters_Boosters_EN-1867x1998-657538e.avif"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Inglés"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "booster-crown-zenith-my0syheq",
+    "name": "Booster Crown Zenith",
+    "category": "Pokémon TCG",
+    "categoryId": "pokemon",
+    "price": 40000,
+    "description": "¡La aventura llega a su máximo esplendor! ✨ Explora la expansión Crown Zenith, una de las colecciones más especiales de Pokémon TCG, con increíbles ilustraciones, cartas raras y Pokémon que harán destacar cualquier colección.",
+    "expansion": "Crown Zenith",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": false,
+    "encargo": false,
+    "includes": [
+      "10 cartas de juego",
+      "1 carta de Energía Básica o marcador VSTAR"
+    ],
+    "images": [
+      "images/products/pokemon-crown-zenith-booster-englisch.avif"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Español"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "first-partner-illustration-collection-series-2-mxtkb5r7",
     "name": "First Partner Illustration Collection Series 2",
     "category": "Pokémon TCG",
@@ -8,7 +139,7 @@
     "originalPrice": 110000,
     "description": "La segunda serie de First Partner Illustration Collection reúne a los Pokémon iniciales de tres generaciones muy queridas: Johto, Unova y Galar. Una colección especial que destaca por sus increíbles ilustraciones promocionales, perfectas para los amantes de Pokémon y los coleccionistas.",
     "expansion": "Otros",
-    "status": "disponible",
+    "status": "agotado",
     "new": true,
     "bestSeller": true,
     "encargo": false,
@@ -2804,12 +2935,11 @@
     "name": "Tin Day/Night 30th Celebration",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "30th-celebration",
     "price": 120000,
     "description": "Celebra los 30 años de Pokémon con la 30th Celebration ex Tin, disponible en las versiones Day – Sylveon ex y Night – Greninja ex. Cada lata presenta a uno de estos poderosos Pokémon ex y combina una carta promocional exclusiva con sobres de la expansión especial 30th Celebration.\n\nUna presentación compacta y coleccionable, ideal para quienes quieren disfrutar de varias aperturas y conservar la lata como parte de su colección.",
     "expansion": "30th aniversario",
-    "status": "agotado",
-    "new": false,
+    "status": "disponible",
+    "new": true,
     "bestSeller": false,
     "encargo": false,
     "includes": [
@@ -3083,7 +3213,7 @@
     "originalPrice": 35000,
     "description": "Prepárate para una de las expansiones más queridas de Pokémon Cielos Evolutivos. Con Rayquaza VMAX como protagonista y las distintas Evoluciones de Eevee entre sus cartas más destacadas, cada sobre ofrece la oportunidad de descubrir nuevas cartas para tu colección.\n\nUna expansión que combina poderosos Pokémon de tipo Dragón, Pokémon V y VMAX y algunas de las evoluciones de Eevee más buscadas.",
     "expansion": "Evolving Skies",
-    "status": "agotado",
+    "status": "disponible",
     "new": false,
     "bestSeller": false,
     "encargo": false,
@@ -3354,7 +3484,7 @@
         "options": [
           {
             "value": "Español",
-            "price": 235000
+            "price": 205000
           },
           {
             "value": "Inglés",
@@ -4385,12 +4515,13 @@
     "name": "Booster Astral Radiance",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 30000,
+    "price": 25000,
+    "originalPrice": 30000,
     "description": "Viaja hasta la antigua región de Hisui y descubre los misterios de Astral Radiance, una de las expansiones más destacadas de la era Sword & Shield.\n\nCada sobre te brinda la oportunidad de encontrar poderosos Pokémon V y VSTAR, incluyendo a Palkia Origen VSTAR y Dialga Origen VSTAR, además de Pokémon de Hisui y las especiales cartas Radiant Pokémon.\n\nTambién podrás descubrir cartas de la Trainer Gallery, con increíbles ilustraciones que muestran a Pokémon junto a sus Entrenadores.",
     "expansion": "Astral Radiance",
-    "status": "proximamente",
+    "status": "disponible",
     "new": true,
-    "bestSeller": false,
+    "bestSeller": true,
     "encargo": false,
     "includes": [
       "10 cartas de la expansión",
@@ -4405,7 +4536,7 @@
         "options": [
           {
             "value": "Español",
-            "price": 30000
+            "price": 25000
           }
         ]
       }
@@ -4704,13 +4835,12 @@
     "name": "Pokemon Day 2026",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "price": 80000,
-    "originalPrice": 90000,
+    "price": 100000,
     "description": "Haz parte de una celebración histórica con la Pokémon Day 2026 Collection, una colección especial creada para conmemorar el 30.º aniversario de Pokémon.",
     "expansion": "Otros",
     "status": "disponible",
-    "new": false,
-    "bestSeller": true,
+    "new": true,
+    "bestSeller": false,
     "encargo": false,
     "includes": [
       "1 carta promocional foil de Pikachu con sello de Pokémon Day 2026",
@@ -4725,8 +4855,8 @@
         "name": "Idioma",
         "options": [
           {
-            "value": "Español",
-            "price": 80000
+            "value": "Inglés",
+            "price": 100000
           }
         ]
       }
@@ -4869,12 +4999,11 @@
     "name": "Booster Box Perfect Order",
     "category": "Pokémon TCG",
     "categoryId": "pokemon",
-    "subcategoryId": "perfect-order",
     "price": 730000,
     "originalPrice": 750000,
     "description": "Adéntrate en Mega Evolution Perfect Order, la cuarta expansión de la era Mega Evolution, donde el poder de las Mega Evoluciones se combina con nuevas estrategias, Pokémon ex y espectaculares cartas de colección.",
     "expansion": "Perfect Order",
-    "status": "disponible",
+    "status": "agotado",
     "new": false,
     "bestSeller": true,
     "encargo": false,
@@ -5605,7 +5734,7 @@
     "originalPrice": 25000,
     "description": "Descubre una nueva era del Pokémon TCG con Perfect Order, la tercera expansión principal de la serie Mega Evolution, inspirada en el universo de Pokémon Legends: Z-A.",
     "expansion": "Perfect Order",
-    "status": "disponible",
+    "status": "preventa",
     "new": true,
     "bestSeller": false,
     "encargo": false,
@@ -5861,7 +5990,7 @@
     "originalPrice": 70000,
     "description": "¿Qué hay dentro de una Poké Ball? ¡La respuesta son las cartas TCG de Pokémon, por supuesto!",
     "expansion": "Otros",
-    "status": "agotado",
+    "status": "disponible",
     "new": true,
     "bestSeller": true,
     "encargo": false,
@@ -5871,8 +6000,7 @@
       "1 Sobre de Astros Brillantes)"
     ],
     "images": [
-      "images/products/Pokeball Tin.jpg",
-      "images/products/pokeball_boosters_2025x.jpg"
+      "images/products/Pokeball Tin.jpg"
     ],
     "attributes": [
       {

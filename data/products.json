@@ -1,5 +1,124 @@
 [
   {
+    "id": "toucannon---pbl-094084-my7iyf19",
+    "name": "Toucannon - PBL-094/084",
+    "category": "Cartas",
+    "categoryId": "cartas",
+    "subcategoryId": "ilustraciones_raras",
+    "price": 6500,
+    "originalPrice": 7000,
+    "description": "Carta 094/084 de Pitch Black de Toucannon en inglés, perfecto estado (Near Mint).",
+    "expansion": "Pitch Black",
+    "condition": "Near Mint",
+    "status": "disponible",
+    "new": false,
+    "bestSeller": true,
+    "encargo": false,
+    "images": [
+      "images/Card/Toucannon_094.png"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Inglés"
+          }
+        ]
+      }
+    ],
+    "stock": 1
+  },
+  {
+    "id": "meowth---30c-144128-my7iw6d0",
+    "name": "Meowth - 30C-144/128",
+    "category": "Cartas",
+    "categoryId": "cartas",
+    "price": 14500,
+    "originalPrice": 18000,
+    "description": "Carta 144/128 de 30th Celebration de Meowth en español, perfecto estado (Near Mint).",
+    "expansion": "30th Celebration",
+    "condition": "Near Mint",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": false,
+    "encargo": false,
+    "images": [
+      "images/Card/Meowth_144.png",
+      "images/Card/Meowth_144_ES.png"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Español"
+          }
+        ]
+      }
+    ],
+    "stock": 1
+  },
+  {
+    "id": "umbreon-ex---30c-092128-my7is2y2",
+    "name": "Umbreon ex - 30C-092/128",
+    "category": "Cartas",
+    "categoryId": "cartas",
+    "subcategoryId": "cartas-ex",
+    "price": 5000,
+    "description": "Carta 092/128 de 30th Celebration de Umbreon ex en inglés, perfecto estado (Near Mint).",
+    "expansion": "30th Celebration",
+    "condition": "Near Mint",
+    "status": "disponible",
+    "new": true,
+    "bestSeller": false,
+    "encargo": false,
+    "images": [
+      "images/Card/Umbreon_ex_092.png"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Inglés"
+          }
+        ]
+      }
+    ],
+    "stock": 1
+  },
+  {
+    "id": "alolan-exeggutor---mep-094-my7ipzyr",
+    "name": "Alolan Exeggutor - MEP-094",
+    "category": "Cartas",
+    "categoryId": "cartas",
+    "subcategoryId": "cartas_estandar",
+    "price": 1500,
+    "originalPrice": 2000,
+    "description": "Carta 094 de MEP Black Star Promos de Alolan Exeggutor en inglés, perfecto estado (Near Mint).",
+    "expansion": "Promo",
+    "condition": "Near Mint",
+    "status": "disponible",
+    "new": false,
+    "bestSeller": true,
+    "encargo": false,
+    "images": [
+      "images/Card/Alolan_Exeggutor_094.png"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Inglés"
+          }
+        ]
+      }
+    ],
+    "stock": 1
+  },
+  {
     "id": "charizard-ex-special-collection-my222dps",
     "name": "Charizard ex Special Collection",
     "category": "Pokémon TCG",

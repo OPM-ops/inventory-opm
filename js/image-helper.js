@@ -61,6 +61,64 @@
   const limpio = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/[^a-zA-Z0-9]+/g, '_').replace(/^_+|_+$/g, '');
 
+  // ── Llenar el producto con los datos de la carta (como el Card Scanner) ──
+  const AJUSTES = { ihDolar: '3200', ihMargen: '15', ihMinimo: '0', ihIdioma: 'Inglés', ihEstadoCarta: 'Near Mint' };
+  const VARIANTES = { normal: 'Normal', holofoil: 'Holo', 'reverse-holofoil': 'Reverse' };
+  const val = id => document.getElementById(id).value;
+  const poner = (id, v) => {
+    const e = document.getElementById(id);
+    e.value = v;
+    e.dispatchEvent(new Event('input', { bubbles: true }));
+    e.dispatchEvent(new Event('change', { bubbles: true }));
+  };
+  const getJSON = async url => { const r = await fetch(url); if (!r.ok) throw new Error('TCGdex ' + r.status); return r.json(); };
+
+  // Código del set (POR, MEP...). Si la API no lo tiene, se pregunta una vez y se recuerda.
+  function codigoSet(set) {
+    const k = 'opm_set_' + set.id;
+    let cod = set.abbreviation?.official || localStorage.getItem(k);
+    if (!cod) {
+      cod = (prompt(`¿Cuál es el código del set "${set.name}"? (ej. POR)`) || '').trim().toUpperCase();
+      if (cod) localStorage.setItem(k, cod);
+    }
+    return cod || set.id.toUpperCase();
+  }
+
+  async function rellenar(resumen) {
+    if (val('formName') && val('formPrice') && !confirm('Este producto ya tiene datos. ¿Reemplazarlos con los de la carta?')) return '';
+    const carta = await getJSON(`${API}/cards/${encodeURIComponent(resumen.id)}`);
+    const set = await getJSON(`${API}/sets/${encodeURIComponent(carta.set.id)}`);
+    const total = /promo/i.test(set.name) ? '' : String(set.cardCount?.official || '').padStart(3, '0');
+    const numero = carta.localId + (total && total !== '000' ? '/' + total : '');
+    const idioma = val('ihIdioma'), estadoCarta = val('ihEstadoCarta');
+
+    poner('formName', `${carta.name} - ${codigoSet(set)}-${numero}`);
+    poner('formCategory', 'cartas');
+    poner('formExpansion', set.name);
+    poner('formCondition', estadoCarta);
+    poner('formStock', 1);
+    poner('formDescription', `Carta ${numero} de ${set.name} de ${carta.name} en ${idioma.toLowerCase()}, ${
+      ['Mint', 'Near Mint'].includes(estadoCarta) ? 'perfecto estado' : 'estado'} (${estadoCarta}).`);
+
+    // Precio: mercado TCGplayer en USD × dólar + margen, redondeado hacia arriba a $100
+    const precios = Object.entries(VARIANTES)
+      .map(([k, nombre]) => [nombre, carta.pricing?.tcgplayer?.[k]?.marketPrice])
+      .filter(([, usd]) => usd > 0);
+    let aviso = 'Sin precio de mercado: escríbelo a mano.';
+    let precio = '';
+    if (precios.length) {
+      const [nombre, usd] = precios[0];
+      const cop = usd * Number(val('ihDolar')) * (1 + Number(val('ihMargen')) / 100);
+      precio = Math.max(Math.ceil(cop / 100 - 1e-9) * 100, Number(val('ihMinimo')));
+      aviso = 'Mercado: ' + precios.map(([n, u]) => `${n} US$${u}`).join(' · ') + ` (precio calculado con ${nombre}).`;
+    }
+    poner('formPrice', precio);
+
+    document.getElementById('attributesBuilder').innerHTML = '';
+    addAttributeBlock('Idioma', [{ value: idioma }]);
+    return aviso;
+  }
+
   // ── Buscar cartas ──
   async function buscar() {
     const cont = document.getElementById('ihResultados');
@@ -75,7 +133,7 @@
     try {
       sets = sets || Object.fromEntries((await (await fetch(`${API}/sets`)).json()).map(s => [s.id, s.name]));
       let cartas = await (await fetch(`${API}/cards?name=${encodeURIComponent(q)}`)).json();
-      cartas = cartas.filter(c => c.image && (numero === null || parseInt(c.localId, 10) === numero));
+      cartas = cartas.filter(c => numero === null || parseInt(c.localId, 10) === numero);
       // Si ya escribiste la expansión, esas cartas salen primero
       const exp = document.getElementById('formExpansion').value.trim().toLowerCase();
       const setDe = c => sets[c.id.slice(0, -(c.localId.length + 1))] || '';
@@ -85,18 +143,25 @@
         const b = document.createElement('button');
         b.type = 'button';
         b.style.cssText = 'background:none;border:1px solid #8886;border-radius:8px;padding:4px;cursor:pointer;color:inherit;font-size:11px';
-        b.innerHTML = `<img src="${c.image}/low.webp" style="width:100%" loading="lazy"><br>${setDe(c)} #${c.localId}`;
+        b.innerHTML = `${c.image ? `<img src="${c.image}/low.webp" style="width:100%" loading="lazy">` : `${c.name}<br>(sin imagen)`}<br>${setDe(c)} #${c.localId}`;
         b.onclick = async () => {
+          estado('Cargando carta…');
+          let aviso = '', imagen = '';
           try {
-            estado('Guardando…');
-            // El permiso se pide aquí, justo después del clic
-            if (window.showDirectoryPicker) await tienePermiso();
-            const r = await fetch(`${c.image}/high.png`);
-            if (!r.ok) throw new Error('imagen no disponible');
-            await guardar(await r.blob(), 'Card', `${limpio(c.name)}_${c.localId}.png`);
-            const e = document.getElementById('formExpansion');
-            if (!e.value) e.value = setDe(c);
-          } catch (err) { estado('No se pudo guardar: ' + err.message); }
+            // El permiso se pide primero, justo después del clic
+            if (c.image && window.showDirectoryPicker) await tienePermiso();
+          } catch { /* sin permiso: la imagen se descarga */ }
+          try {
+            if (!c.image) throw new Error('no disponible en TCGdex');
+            const esp = val('ihIdioma') === 'Español';
+            let r = await fetch(`${esp ? c.image.replace('/en/', '/es/') : c.image}/high.png`);
+            if (!r.ok && esp) r = await fetch(`${c.image}/high.png`);
+            if (!r.ok) throw new Error('no disponible');
+            await guardar(await r.blob(), 'Card', `${limpio(c.name)}_${c.localId}${esp ? '_ES' : ''}.png`);
+          } catch (err) { imagen = `Imagen: ${err.message}. `; }
+          try { aviso = await rellenar(c); }
+          catch (err) { aviso = 'No se pudieron llenar los datos: ' + err.message; }
+          estado(imagen + (aviso || 'Imagen lista ✓'));
         };
         cont.appendChild(b);
       });
@@ -129,6 +194,13 @@
         <input id="ihBuscar" type="text" placeholder="Carta en inglés + número (vacío = usa el nombre)" style="flex:1;min-width:0">
         <button ${btn} id="ihBtn">🔍 Buscar carta</button>
       </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <label>Idioma <select id="ihIdioma"><option>Inglés</option><option>Español</option></select></label>
+        <label>Estado <select id="ihEstadoCarta"><option>Mint</option><option>Near Mint</option><option>Lightly Played</option><option>Moderately Played</option><option>Heavily Played</option><option>Damaged</option></select></label>
+        <label>Dólar (COP) <input id="ihDolar" type="number" style="width:80px"></label>
+        <label>Margen % <input id="ihMargen" type="number" style="width:60px"></label>
+        <label>Precio mínimo <input id="ihMinimo" type="number" style="width:80px"></label>
+      </div>
       <div id="ihResultados" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:6px;max-height:320px;overflow:auto"></div>
       <label>Sellados u otras: guardar en
         <select id="ihCarpeta">${Object.entries(CARPETAS).map(([k, v]) => `<option value="${k}"${k === 'products' ? ' selected' : ''}>${v} (images/${k}/)</option>`).join('')}</select>
@@ -138,6 +210,10 @@
       <small id="ihEstado"></small>`;
     campo.insertAdjacentElement('afterend', p);
     const $ = id => p.querySelector('#' + id);
+    Object.entries(AJUSTES).forEach(([id, def]) => {
+      $(id).value = localStorage.getItem('opm_' + id) ?? def;
+      $(id).onchange = () => localStorage.setItem('opm_' + id, $(id).value);
+    });
     if (!window.showDirectoryPicker) $('ihConectar').style.display = 'none';
     $('ihConectar').onclick = () => elegirCarpeta().catch(() => {});
     $('ihBtn').onclick = buscar;

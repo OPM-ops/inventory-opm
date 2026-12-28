@@ -106,16 +106,22 @@ function buildProductCard(product) {
   // insignias (ES/EN/etc.) para que el cliente sepa en qué idiomas existe
   // ANTES de entrar al detalle — las agotadas se ven atenuadas, no se ocultan,
   // para no generar confusión sobre si el producto "no viene" en ese idioma.
-  const idiomaAttr = (product.attributes || []).find(a => (a.name || '').trim().toLowerCase() === 'idioma');
-  let langBadgesHTML = '';
-  if (idiomaAttr && idiomaAttr.options && idiomaAttr.options.length > 0) {
-    langBadgesHTML = `<div class="product-lang-badges">${idiomaAttr.options.map(opt => {
-      const val = typeof opt === 'string' ? opt : opt.value;
-      const available = !(typeof opt === 'object' && opt.available === false);
-      const countryCode = getLanguageCountryCode(val);
-      return `<span class="product-lang-badge fi fi-${countryCode}${available ? '' : ' product-lang-badge--soldout'}" title="${escapeHtml(val)}${available ? '' : ' (agotado)'}"></span>`;
-    }).join('')}</div>`;
-  }
+  const idiomaAttr = (product.attributes || []).find(a => (a.name || '').toLowerCase().includes('idioma'));
+  // Una sola bandera por idioma, aunque varias opciones lo repitan
+  // (ej. "Mew Inglés" y "Mewtwo Inglés"). Solo se atenúa si TODAS están agotadas.
+  const idiomas = new Map();
+  (idiomaAttr?.options || []).forEach(opt => {
+    const val = typeof opt === 'string' ? opt : opt.value;
+    const available = !(typeof opt === 'object' && opt.available === false);
+    const code = getLanguageCountryCode(val);
+    if (!code) return;
+    idiomas.set(code, idiomas.get(code) || available);
+  });
+  const langBadgesHTML = idiomas.size
+    ? `<div class="product-lang-badges">${[...idiomas].map(([code, available]) =>
+        `<span class="product-lang-badge fi fi-${code}${available ? '' : ' product-lang-badge--soldout'}" title="${LANGUAGE_NAMES[code]}${available ? '' : ' (agotado)'}"></span>`
+      ).join('')}</div>`
+    : '';
 
   return `
     <article class="product-card${isUnavailable ? ' product-card--unavailable' : ''}" data-product-id="${product.id}" tabindex="0" role="button"
@@ -198,23 +204,18 @@ function handleProductGridClick(e) {
 // ─────────────────────────────────────────────
 // HELPER
 // ─────────────────────────────────────────────
-// Devuelve el código ISO de país (para la clase de flag-icons, ej. "fi-es")
-// correspondiente al idioma, para mostrar una bandera SVG real como insignia
-// circular — no depende de que la fuente del sistema soporte emojis de bandera.
+// Busca el idioma DENTRO del texto de la opción ("Mew Inglés", "Español - Mewtwo",
+// "Inglés (Día)") y devuelve el código de país para flag-icons, o null si no hay.
+const LANGUAGE_NAMES = {
+  es: 'Español', us: 'Inglés', jp: 'Japonés', kr: 'Coreano', fr: 'Francés',
+  de: 'Alemán', it: 'Italiano', pt: 'Portugués', cn: 'Chino'
+};
+
 function getLanguageCountryCode(name) {
-  const map = {
-    'español': 'es', 'espanol': 'es',
-    'inglés': 'us', 'ingles': 'us',
-    'japonés': 'jp', 'japones': 'jp',
-    'coreano': 'kr',
-    'francés': 'fr', 'frances': 'fr',
-    'alemán': 'de', 'aleman': 'de',
-    'italiano': 'it',
-    'portugués': 'pt', 'portugues': 'pt',
-    'chino': 'cn'
-  };
-  const key = String(name || '').trim().toLowerCase();
-  return map[key] || 'xx';
+  const text = String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const found = Object.entries(LANGUAGE_NAMES).find(([, label]) =>
+    text.includes(label.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()));
+  return found ? found[0] : null;
 }
 
 // Abrevia la condición de la carta para la insignia pequeña (ej. "Near Mint" -> "NM")

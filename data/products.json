@@ -1,5 +1,34 @@
 [
   {
+    "id": "articuno---mep-097-my7kd9qu",
+    "name": "Articuno - MEP-097",
+    "category": "Cartas",
+    "categoryId": "cartas",
+    "subcategoryId": "cartas_estandar",
+    "price": 1500,
+    "description": "Carta 097 de MEP Black Star Promos de Articuno en inglés, perfecto estado (Near Mint).",
+    "expansion": "Promo",
+    "condition": "Near Mint",
+    "status": "disponible",
+    "new": false,
+    "bestSeller": false,
+    "encargo": false,
+    "images": [
+      "images/Card/Articuno_097.png"
+    ],
+    "attributes": [
+      {
+        "name": "Idioma",
+        "options": [
+          {
+            "value": "Inglés"
+          }
+        ]
+      }
+    ],
+    "stock": 1
+  },
+  {
     "id": "toucannon---pbl-094084-my7iyf19",
     "name": "Toucannon - PBL-094/084",
     "category": "Cartas",
